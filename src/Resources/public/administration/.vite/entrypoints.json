@@ -1,0 +1,23 @@
+{
+    "base": "/bundles/blokbaytickets/administration/",
+    "entryPoints": {
+        "blokbay-tickets": {
+            "css": [],
+            "dynamic": [],
+            "js": [
+                "/bundles/blokbaytickets/administration/assets/blokbay-tickets-efxnnIUP.js"
+            ],
+            "legacy": false,
+            "preload": []
+        }
+    },
+    "legacy": false,
+    "metadatas": {},
+    "version": [
+        "7.1.0",
+        7,
+        1,
+        0
+    ],
+    "viteServer": null
+}

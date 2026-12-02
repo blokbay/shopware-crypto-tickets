@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Divisão de ingressos em cripto",
+        "intro": "Cada ingresso vendido é dividido no momento do pagamento: cada carteira recebe sua parte na hora, menos a mesma taxa Blokbay de 1%. O organizador recebe o que os parceiros deixam. Deixe tudo vazio para receber o preço inteiro na carteira principal.",
+        "limits": "Até 7 carteiras por pagamento, incluindo o organizador. Use carteiras USDC/USDT em redes EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): o mesmo endereço recebe em todas as redes. As partes são porcentagens do preço do ingresso com no máximo 2 casas decimais; juntas não podem passar de 100%.",
+        "splitOff": "A divisão automática ainda não está ativa na sua conta Blokbay: os pedidos são pagos integralmente na carteira da sua conta Blokbay e cada pedido lista as partes que você precisa pagar. Você já pode definir as partes; elas serão usadas assim que a divisão estiver ativa.",
+        "inherited": "Este ingresso usa as partes do evento \"{event}\". Preencha os campos abaixo só para dar a este ingresso partes diferentes.",
+        "eventName": "Evento",
+        "eventHelp": "Nome do evento no resumo. Vazio = nome do produto.",
+        "organizer": "Organizador",
+        "name": "Nome",
+        "wallet": "Carteira (EVM, 0x...)",
+        "share": "Parte (%)",
+        "mainEmpty": "Vazio = carteira principal da loja",
+        "rest": "{pct}% (o restante)",
+        "partner": "Parceiro {n} (local, coorganizador, artista...)",
+        "partnerShort": "Parceiro {n}",
+        "save": "Salvar as cotas",
+        "saved": "Cotas salvas.",
+        "remove": "Remover as cotas",
+        "notSaved": "Divisão de ingressos em cripto: as partes não foram salvas.",
+        "err": {
+            "wallet_empty": "a carteira está faltando.",
+            "wallet_checksum": "a carteira tem um erro de digitação (checksum errado): copie de novo pelo app da carteira.",
+            "wallet_format": "este não é um endereço de carteira EVM (0x seguido de 40 caracteres).",
+            "duplicate": "a mesma carteira aparece duas vezes.",
+            "share": "a parte deve ser uma porcentagem acima de 0 e abaixo de 100, com no máximo 2 casas decimais.",
+            "sum": "as partes dos parceiros somam mais de 100%.",
+            "too_many": "no máximo 6 parceiros além do organizador.",
+            "other": "valor inválido."
+        },
+        "menu": "Ingressos em cripto",
+        "summary": {
+            "title": "Ingressos em cripto: receita e partes por evento",
+            "period": "Período",
+            "d30": "Últimos 30 dias",
+            "d90": "Últimos 90 dias",
+            "d365": "Últimos 12 meses",
+            "all": "Tudo",
+            "note": "Pedidos pagos com ingressos que têm cotas ou um nome de evento. As cotas são líquidas da taxa de 1%. \"Pago no pagamento\" foi direto para a carteira quando o comprador pagou; \"A pagar por você\" foi recebido inteiro pela carteira da sua conta Blokbay porque o pedido não podia ser dividido.",
+            "empty": "Ainda não há pedidos de ingressos pagos neste período.",
+            "reasons": "Por que alguns pedidos não foram divididos"
+        },
+        "col": {
+            "event": "Evento",
+            "tickets": "Ingressos",
+            "orders": "Pedidos",
+            "revenue": "Receita",
+            "shares": "Partes",
+            "recipient": "Destinatário"
+        },
+        "paidOnPayment": "{amount} pago no pagamento",
+        "toPay": "{amount} para você pagar",
+        "mainWallet": "Carteira principal",
+        "limit": "Só os últimos {n} pedidos são contados: escolha um período mais curto.",
+        "reason": {
+            "split_unavailable": "a divisão automática ainda não está ativa na sua conta Blokbay",
+            "main_wallet": "a carteira principal não está definida nas configurações de pagamento",
+            "too_many": "mais de 7 carteiras em um pedido",
+            "amount": "o pedido está abaixo de 10 USD (ou o equivalente)",
+            "min": "uma parte está abaixo de 1 USD (ou o equivalente)",
+            "one_wallet": "o pedido inteiro vai para uma só carteira que não é a carteira principal",
+            "blocked": "uma carteira está bloqueada pelo emissor da moeda",
+            "other": "a divisão foi recusada pela Blokbay"
+        }
+    }
+}

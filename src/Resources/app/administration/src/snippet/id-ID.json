@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Pembagian tiket kripto",
+        "intro": "Setiap tiket yang terjual dibagi saat pembayaran: setiap wallet langsung menerima bagiannya, dikurangi biaya Blokbay yang sama sebesar 1%. Penyelenggara menerima sisa setelah bagian mitra. Biarkan semuanya kosong untuk menerima seluruh harga di wallet utama.",
+        "limits": "Hingga 7 wallet per pembayaran, termasuk penyelenggara. Gunakan wallet USDC/USDT di jaringan EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): alamat yang sama menerima di semua jaringan. Bagian adalah persentase dari harga tiket dengan paling banyak 2 desimal; jumlahnya tidak boleh lebih dari 100%.",
+        "splitOff": "Pembagian otomatis belum aktif di akun Blokbay kamu: pesanan dibayar penuh ke wallet akun Blokbay kamu dan setiap pesanan mencantumkan bagian yang harus kamu bayar sendiri. Kamu bisa mengatur bagian sekarang; bagian itu dipakai begitu pembagian aktif.",
+        "inherited": "Tiket ini memakai bagian dari acara \"{event}\". Isi kolom di bawah hanya jika ingin memberi tiket ini bagian yang berbeda.",
+        "eventName": "Acara",
+        "eventHelp": "Nama acara di ringkasan. Kosong = nama produk.",
+        "organizer": "Penyelenggara",
+        "name": "Nama",
+        "wallet": "Wallet (EVM, 0x...)",
+        "share": "Bagian (%)",
+        "mainEmpty": "Kosong = wallet utama toko",
+        "rest": "{pct}% (sisanya)",
+        "partner": "Mitra {n} (venue, co-penyelenggara, artis...)",
+        "partnerShort": "Mitra {n}",
+        "save": "Simpan bagian",
+        "saved": "Bagian tersimpan.",
+        "remove": "Hapus bagian",
+        "notSaved": "Pembagian tiket kripto: bagian tidak disimpan.",
+        "err": {
+            "wallet_empty": "wallet belum diisi.",
+            "wallet_checksum": "wallet salah ketik (checksum salah): salin lagi dari aplikasi wallet.",
+            "wallet_format": "ini bukan alamat wallet EVM (0x diikuti 40 karakter).",
+            "duplicate": "wallet yang sama muncul dua kali.",
+            "share": "bagian harus berupa persentase di atas 0 dan di bawah 100, dengan paling banyak 2 desimal.",
+            "sum": "jumlah bagian mitra lebih dari 100%.",
+            "too_many": "paling banyak 6 mitra selain penyelenggara.",
+            "other": "nilai tidak valid."
+        },
+        "menu": "Tiket kripto",
+        "summary": {
+            "title": "Tiket kripto: pendapatan dan bagian per acara",
+            "period": "Periode",
+            "d30": "30 hari terakhir",
+            "d90": "90 hari terakhir",
+            "d365": "12 bulan terakhir",
+            "all": "Semua",
+            "note": "Pesanan terbayar dengan tiket yang memiliki bagian atau nama acara. Bagian sudah dikurangi biaya 1%. \"Dibayar saat pembayaran\" langsung masuk ke wallet saat pembeli membayar; \"Dibayar sendiri\" diterima penuh oleh wallet akun Blokbay Anda karena pesanan tidak dapat dibagi.",
+            "empty": "Belum ada pesanan tiket yang dibayar pada periode ini.",
+            "reasons": "Mengapa beberapa pesanan tidak dibagi"
+        },
+        "col": {
+            "event": "Acara",
+            "tickets": "Tiket",
+            "orders": "Pesanan",
+            "revenue": "Pendapatan",
+            "shares": "Bagian",
+            "recipient": "Penerima"
+        },
+        "paidOnPayment": "{amount} dibayar saat pembayaran",
+        "toPay": "{amount} harus kamu bayar",
+        "mainWallet": "Wallet utama",
+        "limit": "Hanya {n} pesanan terakhir yang dihitung: pilih periode yang lebih pendek.",
+        "reason": {
+            "split_unavailable": "pembagian otomatis belum aktif di akun Blokbay kamu",
+            "main_wallet": "wallet utama belum diatur di pengaturan pembayaran",
+            "too_many": "lebih dari 7 wallet dalam satu pesanan",
+            "amount": "pesanan di bawah 10 USD (atau setaranya)",
+            "min": "ada bagian di bawah 1 USD (atau setaranya)",
+            "one_wallet": "seluruh pesanan masuk ke satu wallet yang bukan wallet utama",
+            "blocked": "sebuah wallet diblokir oleh penerbit koin",
+            "other": "pembagian ditolak oleh Blokbay"
+        }
+    }
+}

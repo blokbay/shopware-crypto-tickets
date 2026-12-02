@@ -1,0 +1,85 @@
+{
+    "name": "blokbay/shopware-tickets",
+    "description": "Sell event tickets in crypto and split each sale between organizer, venue and up to 6 partners: every wallet is paid in the same transaction. 1% per payment, no custody.",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "keywords": [
+        "shopware",
+        "shopware6",
+        "event tickets",
+        "crypto tickets",
+        "revenue split",
+        "split payments",
+        "crypto payments",
+        "usdt",
+        "usdc",
+        "non-custodial",
+        "blokbay"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Blokbay",
+            "homepage": "https://blokbay.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "shopware/core": "~6.7.0",
+        "blokbay/shopware-payment": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blokbay\\Tickets\\": "src/"
+        }
+    },
+    "extra": {
+        "shopware-plugin-class": "Blokbay\\Tickets\\BlokbayTickets",
+        "plugin-icon": "src/Resources/config/plugin.png",
+        "copyright": "(c) Blokbay",
+        "label": {
+            "en-GB": "Blokbay Crypto Tickets & Revenue Split",
+            "it-IT": "Blokbay: Biglietti in crypto",
+            "fr-FR": "Blokbay: Billets en crypto",
+            "de-DE": "Blokbay: Krypto-Tickets",
+            "es-ES": "Blokbay: Entradas en cripto",
+            "pt-BR": "Blokbay: Ingressos em cripto",
+            "ru-RU": "Blokbay: Билеты за криптовалюту",
+            "zh-CN": "Blokbay: 加密货币门票",
+            "ja-JP": "Blokbay: 暗号資産チケット",
+            "hi-IN": "Blokbay: क्रिप्टो टिकट",
+            "ko-KR": "Blokbay: 암호화폐 티켓",
+            "tr-TR": "Blokbay: Kripto biletler",
+            "id-ID": "Blokbay: Tiket kripto",
+            "ar-SA": "Blokbay: تذاكر بالعملات المشفرة",
+            "vi-VN": "Blokbay: Vé bằng tiền mã hóa",
+            "pl-PL": "Blokbay: Bilety za krypto"
+        },
+        "description": {
+            "en-GB": "Sell event tickets in crypto and split each sale between organizer, venue and up to 6 partners: every wallet is paid in the same transaction. 1% per payment, no custody.",
+            "it-IT": "Ogni biglietto venduto viene diviso al momento del pagamento: ogni wallet riceve subito la sua quota, meno la stessa commissione Blokbay dell'1%. L'organizzatore riceve ciò che lasciano i soci. Lascia tutto vuoto per ricevere l'intero prezzo sul wallet principale.",
+            "fr-FR": "Chaque billet vendu est partagé au moment du paiement : chaque wallet reçoit tout de suite sa part, moins la même commission Blokbay de 1 %. L'organisateur reçoit ce que laissent les partenaires. Laisse tout vide pour recevoir le prix entier sur le wallet principal.",
+            "de-DE": "Tickets mit Krypto verkaufen und jede Zahlung zwischen Veranstalter, Location und bis zu 6 Partnern aufteilen: alle Wallets in derselben Transaktion. 1 % pro Zahlung.",
+            "es-ES": "Cada entrada vendida se reparte en el momento del pago: cada wallet recibe su parte al instante, menos la misma comisión de Blokbay del 1 %. El organizador recibe lo que dejan los socios. Deja todo vacío para recibir el precio entero en la wallet principal.",
+            "pt-BR": "Cada ingresso vendido é dividido no momento do pagamento: cada carteira recebe sua parte na hora, menos a mesma taxa Blokbay de 1%. O organizador recebe o que os parceiros deixam. Deixe tudo vazio para receber o preço inteiro na carteira principal.",
+            "ru-RU": "Каждый проданный билет делится в момент оплаты: каждый кошелёк сразу получает свою долю за вычетом одинаковой комиссии Blokbay 1%. Организатор получает то, что остаётся после партнёров. Оставь всё пустым, чтобы получать всю цену на основной кошелёк.",
+            "zh-CN": "每张售出的门票在付款时分账：每个钱包立即收到自己的份额，并扣除相同的 1% Blokbay 手续费。主办方获得合作方之外的剩余部分。全部留空则整笔票款进入主钱包。",
+            "ja-JP": "販売されたチケットは支払い時に分配されます。各ウォレットはすぐに自分の分配分を受け取り、同じ 1% の Blokbay 手数料が差し引かれます。主催者はパートナーの分を除いた残りを受け取ります。すべて空欄にすると、代金全額がメインウォレットに入ります。",
+            "hi-IN": "हर बिका टिकट भुगतान के समय बाँटा जाता है: हर वॉलेट को तुरंत अपना हिस्सा मिलता है, उसी 1% Blokbay शुल्क को घटाकर। पार्टनरों के बाद जो बचता है वह आयोजक को मिलता है। पूरी कीमत मुख्य वॉलेट में पाने के लिए सब खाली छोड़ दो।",
+            "ko-KR": "판매된 각 티켓은 결제 순간에 분배됩니다. 모든 지갑이 동일한 1% Blokbay 수수료를 뺀 자기 몫을 즉시 받습니다. 주최자는 파트너 몫을 뺀 나머지를 받습니다. 전체 금액을 메인 지갑으로 받으려면 모두 비워 두세요.",
+            "tr-TR": "Satılan her bilet ödeme anında paylaştırılır: her cüzdan, aynı %1 Blokbay ücreti düşülerek payını hemen alır. Organizatör, ortaklardan kalanı alır. Fiyatın tamamını ana cüzdanda almak için her şeyi boş bırak.",
+            "id-ID": "Setiap tiket yang terjual dibagi saat pembayaran: setiap wallet langsung menerima bagiannya, dikurangi biaya Blokbay yang sama sebesar 1%. Penyelenggara menerima sisa setelah bagian mitra. Biarkan semuanya kosong untuk menerima seluruh harga di wallet utama.",
+            "ar-SA": "تُقسَّم كل تذكرة مَبيعة لحظة الدفع: تتلقى كل محفظة حصتها فورًا بعد خصم رسوم Blokbay نفسها البالغة 1%. يتلقى المنظّم ما يتبقى بعد الشركاء. اترك كل شيء فارغًا لتتلقى السعر كاملًا في المحفظة الرئيسية.",
+            "vi-VN": "Mỗi vé bán ra được chia ngay lúc thanh toán: mỗi ví nhận phần của mình ngay lập tức, trừ cùng mức phí Blokbay 1%. Ban tổ chức nhận phần còn lại sau các đối tác. Để trống tất cả để nhận toàn bộ giá vào ví chính.",
+            "pl-PL": "Każdy sprzedany bilet jest dzielony w chwili płatności: każdy portfel od razu otrzymuje swój udział, pomniejszony o tę samą opłatę Blokbay w wysokości 1%. Organizator otrzymuje to, co zostaje po partnerach. Zostaw wszystko puste, aby otrzymywać całą cenę na portfel główny."
+        },
+        "manufacturerLink": {
+            "en-GB": "https://blokbay.com",
+            "de-DE": "https://blokbay.com"
+        },
+        "supportLink": {
+            "en-GB": "https://blokbay.com/docs/api",
+            "de-DE": "https://blokbay.com/docs/api"
+        }
+    }
+}

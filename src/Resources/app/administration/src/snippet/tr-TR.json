@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Kripto bilet gelir paylaşımı",
+        "intro": "Satılan her bilet ödeme anında paylaştırılır: her cüzdan, aynı %1 Blokbay ücreti düşülerek payını hemen alır. Organizatör, ortaklardan kalanı alır. Fiyatın tamamını ana cüzdanda almak için her şeyi boş bırak.",
+        "limits": "Ödeme başına organizatör dahil en fazla 7 cüzdan. EVM ağlarında (Ethereum, Polygon, BNB Chain, Base, Arbitrum) USDC/USDT cüzdanları kullan: aynı adres tüm ağlarda alır. Paylar, bilet fiyatının en fazla 2 ondalıklı yüzdesidir; toplamları %100'ü geçemez.",
+        "splitOff": "Otomatik paylaşım Blokbay hesabında henüz etkin değil: siparişler tamamen Blokbay hesabının cüzdanına ödenir ve her sipariş, kendin ödemen gereken payları listeler. Payları şimdiden ayarlayabilirsin; paylaşım etkinleşir etkinleşmez kullanılırlar.",
+        "inherited": "Bu bilet \"{event}\" etkinliğinin paylarını kullanır. Aşağıdaki alanları yalnızca bu bilete farklı paylar vermek için doldur.",
+        "eventName": "Etkinlik",
+        "eventHelp": "Özette etkinlik adı. Boş = ürün adı.",
+        "organizer": "Organizatör",
+        "name": "Ad",
+        "wallet": "Cüzdan (EVM, 0x...)",
+        "share": "Pay (%)",
+        "mainEmpty": "Boş = mağazanın ana cüzdanı",
+        "rest": "{pct}% (kalan)",
+        "partner": "Ortak {n} (mekân, ortak organizatör, sanatçı...)",
+        "partnerShort": "Ortak {n}",
+        "save": "Payları kaydet",
+        "saved": "Paylar kaydedildi.",
+        "remove": "Payları kaldır",
+        "notSaved": "Kripto bilet gelir paylaşımı: paylar kaydedilmedi.",
+        "err": {
+            "wallet_empty": "cüzdan eksik.",
+            "wallet_checksum": "cüzdanda yazım hatası var (sağlama toplamı yanlış): cüzdan uygulamasından yeniden kopyala.",
+            "wallet_format": "bu bir EVM cüzdan adresi değil (0x ve ardından 40 karakter).",
+            "duplicate": "aynı cüzdan iki kez yazılmış.",
+            "share": "pay, 0'dan büyük ve 100'den küçük, en fazla 2 ondalıklı bir yüzde olmalı.",
+            "sum": "ortakların payları toplamı %100'ü geçiyor.",
+            "too_many": "organizatör dışında en fazla 6 ortak.",
+            "other": "geçersiz değer."
+        },
+        "menu": "Kripto biletler",
+        "summary": {
+            "title": "Kripto biletler: etkinlik başına gelir ve paylar",
+            "period": "Dönem",
+            "d30": "Son 30 gün",
+            "d90": "Son 90 gün",
+            "d365": "Son 12 ay",
+            "all": "Tümü",
+            "note": "Payları veya etkinlik adı olan biletler içeren ödenmiş siparişler. Paylar %1 ücret düşülmüş tutarlardır. \"Ödemede ödendi\" alıcı ödediğinde doğrudan cüzdana gitti; \"Sizin ödemeniz gereken\" sipariş bölünemediği için tamamen Blokbay hesabınızın cüzdanına geldi.",
+            "empty": "Bu dönemde henüz ödenmiş bilet siparişi yok.",
+            "reasons": "Bazı siparişler neden bölünmedi"
+        },
+        "col": {
+            "event": "Etkinlik",
+            "tickets": "Biletler",
+            "orders": "Siparişler",
+            "revenue": "Gelir",
+            "shares": "Paylar",
+            "recipient": "Alıcı"
+        },
+        "paidOnPayment": "{amount} ödemede ödendi",
+        "toPay": "{amount} kendin ödeyeceksin",
+        "mainWallet": "Ana cüzdan",
+        "limit": "Yalnızca son {n} sipariş sayılıyor: daha kısa bir dönem seç.",
+        "reason": {
+            "split_unavailable": "otomatik paylaşım Blokbay hesabında henüz etkin değil",
+            "main_wallet": "ana cüzdan ödeme ayarlarında belirlenmemiş",
+            "too_many": "bir siparişte 7'den fazla cüzdan",
+            "amount": "sipariş 10 USD'nin (veya karşılığının) altında",
+            "min": "bir pay 1 USD'nin (veya karşılığının) altında",
+            "one_wallet": "siparişin tamamı ana cüzdan olmayan tek bir cüzdana gidiyor",
+            "blocked": "bir cüzdan coin'in ihraççısı tarafından engellenmiş",
+            "other": "paylaşım Blokbay tarafından reddedildi"
+        }
+    }
+}

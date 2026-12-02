@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Partage des billets en crypto",
+        "intro": "Chaque billet vendu est partagé au moment du paiement : chaque wallet reçoit tout de suite sa part, moins la même commission Blokbay de 1 %. L'organisateur reçoit ce que laissent les partenaires. Laisse tout vide pour recevoir le prix entier sur le wallet principal.",
+        "limits": "Jusqu'à 7 wallets par paiement, organisateur compris. Utilise des wallets USDC/USDT sur les réseaux EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum) : la même adresse reçoit sur tous les réseaux. Les parts sont des pourcentages du prix du billet avec 2 décimales au plus ; ensemble elles ne peuvent pas dépasser 100 %.",
+        "splitOff": "Le partage automatique n'est pas encore actif sur ton compte Blokbay : les commandes sont payées en totalité sur le wallet de ton compte Blokbay et chaque commande indique les parts que tu dois payer toi-même. Tu peux déjà régler les parts ; elles seront utilisées dès que le partage sera actif.",
+        "inherited": "Ce billet utilise les parts de l'événement « {event} ». Remplis les champs ci-dessous seulement pour donner à ce billet des parts différentes.",
+        "eventName": "Événement",
+        "eventHelp": "Nom de l'événement dans le récapitulatif. Vide = nom du produit.",
+        "organizer": "Organisateur",
+        "name": "Nom",
+        "wallet": "Wallet (EVM, 0x...)",
+        "share": "Part (%)",
+        "mainEmpty": "Vide = wallet principal de la boutique",
+        "rest": "{pct}% (le reste)",
+        "partner": "Partenaire {n} (salle, co-organisateur, artiste...)",
+        "partnerShort": "Partenaire {n}",
+        "save": "Enregistrer les parts",
+        "saved": "Parts enregistrées.",
+        "remove": "Supprimer les parts",
+        "notSaved": "Partage des billets en crypto : les parts n'ont pas été enregistrées.",
+        "err": {
+            "wallet_empty": "le wallet manque.",
+            "wallet_checksum": "le wallet contient une faute de frappe (somme de contrôle erronée) : copie-le à nouveau depuis l'application du wallet.",
+            "wallet_format": "ce n'est pas une adresse de wallet EVM (0x suivi de 40 caractères).",
+            "duplicate": "le même wallet apparaît deux fois.",
+            "share": "la part doit être un pourcentage supérieur à 0 et inférieur à 100, avec 2 décimales au plus.",
+            "sum": "les parts des partenaires dépassent 100 %.",
+            "too_many": "6 partenaires au plus en plus de l'organisateur.",
+            "other": "valeur non valide."
+        },
+        "menu": "Billets en crypto",
+        "summary": {
+            "title": "Billets en crypto : recettes et parts par événement",
+            "period": "Période",
+            "d30": "30 derniers jours",
+            "d90": "90 derniers jours",
+            "d365": "12 derniers mois",
+            "all": "Tout",
+            "note": "Commandes payées contenant des billets avec des parts ou un nom d'événement. Les parts sont nettes des frais de 1 %. « Payé au paiement » est allé directement au wallet lors du paiement ; « À payer vous-même » a été reçu en entier par le wallet de votre compte Blokbay car la commande ne pouvait pas être répartie.",
+            "empty": "Aucune commande de billets payée sur cette période pour l'instant.",
+            "reasons": "Pourquoi certaines commandes n'ont pas été réparties"
+        },
+        "col": {
+            "event": "Événement",
+            "tickets": "Billets",
+            "orders": "Commandes",
+            "revenue": "Recette",
+            "shares": "Parts",
+            "recipient": "Destinataire"
+        },
+        "paidOnPayment": "{amount} versé au paiement",
+        "toPay": "{amount} à payer toi-même",
+        "mainWallet": "Wallet principal",
+        "limit": "Seules les {n} dernières commandes sont comptées : choisis une période plus courte.",
+        "reason": {
+            "split_unavailable": "le partage automatique n'est pas encore actif sur ton compte Blokbay",
+            "main_wallet": "le wallet principal n'est pas défini dans les réglages de paiement",
+            "too_many": "plus de 7 wallets dans une commande",
+            "amount": "la commande est inférieure à 10 USD (ou l'équivalent)",
+            "min": "une part est inférieure à 1 USD (ou l'équivalent)",
+            "one_wallet": "toute la commande va à un seul wallet qui n'est pas le wallet principal",
+            "blocked": "un wallet est bloqué par l'émetteur de la monnaie",
+            "other": "le partage a été refusé par Blokbay"
+        }
+    }
+}

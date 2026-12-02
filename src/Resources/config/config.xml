@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>Revenue split</title>
+            <title lang="it-IT">Divisione dell'incasso</title>
+            <title lang="fr-FR">Partage de la recette</title>
+            <title lang="de-DE">Aufteilung der Einnahmen</title>
+            <title lang="es-ES">Reparto de la recaudación</title>
+            <title lang="pt-BR">Divisão da receita</title>
+            <title lang="ru-RU">Разделение выручки</title>
+            <title lang="zh-CN">收入分账</title>
+            <title lang="ja-JP">売上の分配</title>
+            <title lang="hi-IN">कमाई का बँटवारा</title>
+            <title lang="ko-KR">수익 분배</title>
+            <title lang="tr-TR">Gelir paylaşımı</title>
+            <title lang="id-ID">Pembagian pendapatan</title>
+            <title lang="ar-SA">تقسيم الإيرادات</title>
+            <title lang="vi-VN">Chia doanh thu</title>
+            <title lang="pl-PL">Podział przychodu</title>
+
+        <input-field type="text">
+            <name>mainWallet</name>
+            <label>Main wallet</label>
+            <label lang="it-IT">Wallet principale</label>
+            <label lang="fr-FR">Wallet principal</label>
+            <label lang="de-DE">Haupt-Wallet</label>
+            <label lang="es-ES">Wallet principal</label>
+            <label lang="pt-BR">Carteira principal</label>
+            <label lang="ru-RU">Основной кошелёк</label>
+            <label lang="zh-CN">主钱包</label>
+            <label lang="ja-JP">メインウォレット</label>
+            <label lang="hi-IN">मुख्य वॉलेट</label>
+            <label lang="ko-KR">메인 지갑</label>
+            <label lang="tr-TR">Ana cüzdan</label>
+            <label lang="id-ID">Wallet utama</label>
+            <label lang="ar-SA">المحفظة الرئيسية</label>
+            <label lang="vi-VN">Ví chính</label>
+            <label lang="pl-PL">Portfel główny</label>
+            <helpText>Your EVM wallet (0x...), best the same one set in your Blokbay account. It receives the organizer share when an event has no organizer wallet, plus shipping, fees and products without shares. Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account.</helpText>
+            <helpText lang="it-IT">Il tuo wallet EVM (0x...), meglio lo stesso impostato nel tuo conto Blokbay. Riceve la quota dell'organizzatore quando un evento non ha un wallet dell'organizzatore, più spedizione, supplementi e prodotti senza quote. Prezzi: 1% per pagamento, nessun costo fisso. Ogni wallet riceve la sua quota meno lo stesso 1%. I pagamenti divisi si fanno in USDC o USDT sulle reti EVM; gli ordini senza soci si possono pagare anche con le altre monete attive sul tuo conto Blokbay.</helpText>
+            <helpText lang="fr-FR">Ton wallet EVM (0x...), de préférence le même que celui de ton compte Blokbay. Il reçoit la part de l'organisateur quand un événement n'a pas de wallet d'organisateur, ainsi que la livraison, les frais et les produits sans parts. Tarifs : 1 % par paiement, aucun coût fixe. Chaque wallet reçoit sa part moins le même 1 %. Les paiements partagés se font en USDC ou USDT sur les réseaux EVM ; les commandes sans partenaires peuvent aussi être payées avec les autres monnaies actives sur ton compte Blokbay.</helpText>
+            <helpText lang="de-DE">Deine EVM-Wallet (0x...), am besten dieselbe wie in deinem Blokbay-Konto. Sie erhält den Anteil des Veranstalters, wenn eine Veranstaltung keine Veranstalter-Wallet hat, sowie Versand, Gebühren und Produkte ohne Anteile. Preise: 1 % pro Zahlung, keine Fixkosten. Jede Wallet erhält ihren Anteil abzüglich derselben 1 %. Aufgeteilte Zahlungen erfolgen in USDC oder USDT in EVM-Netzwerken; Bestellungen ohne Partner können auch mit den anderen auf deinem Blokbay-Konto aktiven Coins bezahlt werden.</helpText>
+            <helpText lang="es-ES">Tu wallet EVM (0x...), mejor la misma que tienes en tu cuenta Blokbay. Recibe la parte del organizador cuando un evento no tiene wallet de organizador, además del envío, los cargos y los productos sin partes. Precios: 1 % por pago, sin costes fijos. Cada wallet recibe su parte menos el mismo 1 %. Los pagos repartidos se hacen en USDC o USDT en redes EVM; los pedidos sin socios también se pueden pagar con las demás monedas activas en tu cuenta Blokbay.</helpText>
+            <helpText lang="pt-BR">Sua carteira EVM (0x...), de preferência a mesma da sua conta Blokbay. Ela recebe a parte do organizador quando um evento não tem carteira de organizador, além de frete, taxas e produtos sem partes. Preços: 1% por pagamento, sem custos fixos. Cada carteira recebe sua parte menos o mesmo 1%. Pagamentos divididos são feitos em USDC ou USDT em redes EVM; pedidos sem parceiros também podem ser pagos com as outras moedas ativas na sua conta Blokbay.</helpText>
+            <helpText lang="ru-RU">Твой кошелёк EVM (0x...), лучше тот же, что указан в твоём аккаунте Blokbay. Он получает долю организатора, если у мероприятия нет кошелька организатора, а также доставку, сборы и товары без долей. Тарифы: 1% с платежа, без фиксированных расходов. Каждый кошелёк получает свою долю за вычетом одинаковых 1%. Разделённые платежи проводятся в USDC или USDT в сетях EVM; заказы без партнёров можно оплатить и другими монетами, включёнными в твоём аккаунте Blokbay.</helpText>
+            <helpText lang="zh-CN">你的 EVM 钱包（0x...），最好与 Blokbay 账户中设置的相同。当活动没有主办方钱包时，它接收主办方的份额，以及运费、附加费和没有份额的商品。 价格：每笔付款 1%，无固定费用。每个钱包收到自己的份额并扣除相同的 1%。分账付款使用 EVM 网络上的 USDC 或 USDT；没有合作方的订单也可以用你 Blokbay 账户中启用的其他币种支付。</helpText>
+            <helpText lang="ja-JP">EVM ウォレット（0x...）。Blokbay アカウントと同じものがおすすめです。主催者ウォレットのないイベントの主催者分のほか、送料・手数料・分配率のない商品の代金を受け取ります。 料金：1 回の支払いにつき 1%、固定費なし。各ウォレットは同じ 1% を差し引いた分配分を受け取ります。分配する支払いは EVM ネットワーク上の USDC または USDT で行われます。パートナーのいない注文は、Blokbay アカウントで有効なほかの通貨でも支払えます。</helpText>
+            <helpText lang="hi-IN">तुम्हारा EVM वॉलेट (0x...), बेहतर है वही जो तुम्हारे Blokbay खाते में है। जब किसी इवेंट का आयोजक वॉलेट नहीं होता तो आयोजक का हिस्सा इसे मिलता है, साथ में शिपिंग, शुल्क और बिना हिस्सों वाले प्रोडक्ट भी। कीमत: हर भुगतान पर 1%, कोई तय खर्च नहीं। हर वॉलेट को उसी 1% को घटाकर अपना हिस्सा मिलता है। बँटे हुए भुगतान EVM नेटवर्क पर USDC या USDT में होते हैं; बिना पार्टनर वाले ऑर्डर तुम्हारे Blokbay खाते में चालू दूसरे कॉइन से भी चुकाए जा सकते हैं।</helpText>
+            <helpText lang="ko-KR">EVM 지갑(0x...)으로, Blokbay 계정에 설정한 것과 같은 지갑을 권장합니다. 이벤트에 주최자 지갑이 없을 때 주최자 몫을 받으며, 배송비, 수수료, 분배율이 없는 상품 금액도 받습니다. 요금: 결제당 1%, 고정 비용 없음. 모든 지갑은 동일한 1%를 뺀 자기 몫을 받습니다. 분배 결제는 EVM 네트워크의 USDC 또는 USDT로 이루어지며, 파트너가 없는 주문은 Blokbay 계정에서 활성화된 다른 코인으로도 결제할 수 있습니다.</helpText>
+            <helpText lang="tr-TR">EVM cüzdanın (0x...), tercihen Blokbay hesabındakiyle aynı. Bir etkinliğin organizatör cüzdanı yoksa organizatör payını, ayrıca kargo, ücretler ve payı olmayan ürünleri alır. Fiyatlar: ödeme başına %1, sabit maliyet yok. Her cüzdan payını aynı %1 düşülerek alır. Paylaştırılan ödemeler EVM ağlarında USDC veya USDT ile yapılır; ortağı olmayan siparişler Blokbay hesabında etkin diğer coin'lerle de ödenebilir.</helpText>
+            <helpText lang="id-ID">Wallet EVM kamu (0x...), sebaiknya sama dengan yang ada di akun Blokbay kamu. Wallet ini menerima bagian penyelenggara jika acara tidak punya wallet penyelenggara, ditambah ongkos kirim, biaya, dan produk tanpa bagian. Harga: 1% per pembayaran, tanpa biaya tetap. Setiap wallet menerima bagiannya dikurangi 1% yang sama. Pembayaran yang dibagi dilakukan dengan USDC atau USDT di jaringan EVM; pesanan tanpa mitra juga bisa dibayar dengan koin lain yang aktif di akun Blokbay kamu.</helpText>
+            <helpText lang="ar-SA">محفظتك على EVM ‏(0x...)، ويفضَّل أن تكون نفسها المضبوطة في حسابك في Blokbay. تتلقى حصة المنظّم عندما لا تكون للفعالية محفظة منظّم، إضافة إلى الشحن والرسوم والمنتجات بلا حصص. الأسعار: 1% لكل دفعة، بلا تكاليف ثابتة. تتلقى كل محفظة حصتها بعد خصم 1% نفسها. تتم المدفوعات المقسّمة بـ USDC أو USDT على شبكات EVM؛ ويمكن دفع الطلبات التي بلا شركاء أيضًا بالعملات الأخرى المفعّلة في حسابك في Blokbay.</helpText>
+            <helpText lang="vi-VN">Ví EVM của bạn (0x...), tốt nhất là ví đã đặt trong tài khoản Blokbay. Ví này nhận phần của ban tổ chức khi sự kiện không có ví ban tổ chức, cùng với phí vận chuyển, phụ phí và các sản phẩm không có tỷ lệ chia. Phí: 1% mỗi giao dịch, không chi phí cố định. Mỗi ví nhận phần của mình trừ cùng mức 1%. Thanh toán được chia dùng USDC hoặc USDT trên các mạng EVM; đơn hàng không có đối tác cũng có thể thanh toán bằng các đồng tiền khác đã bật trong tài khoản Blokbay của bạn.</helpText>
+            <helpText lang="pl-PL">Twój portfel EVM (0x...), najlepiej ten sam co na koncie Blokbay. Otrzymuje udział organizatora, gdy wydarzenie nie ma portfela organizatora, a także wysyłkę, opłaty i produkty bez udziałów. Cennik: 1% od płatności, bez kosztów stałych. Każdy portfel otrzymuje swój udział pomniejszony o ten sam 1%. Płatności dzielone odbywają się w USDC lub USDT w sieciach EVM; zamówienia bez partnerów można też opłacić innymi monetami włączonymi na Twoim koncie Blokbay.</helpText>
+        </input-field>
+
+        <input-field type="text">
+            <name>mainName</name>
+            <label>Name of the main wallet</label>
+            <label lang="it-IT">Nome del wallet principale</label>
+            <label lang="fr-FR">Nom du wallet principal</label>
+            <label lang="de-DE">Name der Haupt-Wallet</label>
+            <label lang="es-ES">Nombre de la wallet principal</label>
+            <label lang="pt-BR">Nome da carteira principal</label>
+            <label lang="ru-RU">Название основного кошелька</label>
+            <label lang="zh-CN">主钱包名称</label>
+            <label lang="ja-JP">メインウォレットの名前</label>
+            <label lang="hi-IN">मुख्य वॉलेट का नाम</label>
+            <label lang="ko-KR">메인 지갑 이름</label>
+            <label lang="tr-TR">Ana cüzdanın adı</label>
+            <label lang="id-ID">Nama wallet utama</label>
+            <label lang="ar-SA">اسم المحفظة الرئيسية</label>
+            <label lang="vi-VN">Tên ví chính</label>
+            <label lang="pl-PL">Nazwa portfela głównego</label>
+        </input-field>
+
+        <input-field type="single-select">
+            <name>fallback</name>
+            <label>When an order cannot be split automatically</label>
+            <label lang="it-IT">Quando un ordine non si può dividere in automatico</label>
+            <label lang="fr-FR">Quand une commande ne peut pas être partagée automatiquement</label>
+            <label lang="de-DE">Wenn eine Bestellung nicht automatisch aufgeteilt werden kann</label>
+            <label lang="es-ES">Cuando un pedido no se puede repartir automáticamente</label>
+            <label lang="pt-BR">Quando um pedido não pode ser dividido automaticamente</label>
+            <label lang="ru-RU">Если заказ нельзя разделить автоматически</label>
+            <label lang="zh-CN">订单无法自动分账时</label>
+            <label lang="ja-JP">注文を自動で分配できない場合</label>
+            <label lang="hi-IN">जब कोई ऑर्डर अपने आप नहीं बाँटा जा सकता</label>
+            <label lang="ko-KR">주문을 자동으로 분배할 수 없을 때</label>
+            <label lang="tr-TR">Bir sipariş otomatik paylaştırılamadığında</label>
+            <label lang="id-ID">Jika pesanan tidak bisa dibagi otomatis</label>
+            <label lang="ar-SA">عندما لا يمكن تقسيم الطلب تلقائيًا</label>
+            <label lang="vi-VN">Khi đơn hàng không thể chia tự động</label>
+            <label lang="pl-PL">Gdy zamówienia nie da się podzielić automatycznie</label>
+            <defaultValue>single</defaultValue>
+            <options>
+                <option>
+                    <id>single</id>
+                    <name>Take the payment in full to the wallet of my Blokbay account and list the parts to pay in the order</name>
+            <name lang="it-IT">Incassa il pagamento per intero sul wallet del mio conto Blokbay e elenca nell'ordine le parti da pagare</name>
+            <name lang="fr-FR">Encaisser le paiement en totalité sur le wallet de mon compte Blokbay et indiquer dans la commande les parts à payer</name>
+            <name lang="de-DE">Die Zahlung vollständig auf die Wallet meines Blokbay-Kontos nehmen und die auszuzahlenden Anteile in der Bestellung auflisten</name>
+            <name lang="es-ES">Cobrar el pago íntegro en la wallet de mi cuenta Blokbay e indicar en el pedido las partes que hay que pagar</name>
+            <name lang="pt-BR">Receber o pagamento inteiro na carteira da minha conta Blokbay e listar no pedido as partes a pagar</name>
+            <name lang="ru-RU">Принять платёж целиком на кошелёк моего аккаунта Blokbay и указать в заказе доли к выплате</name>
+            <name lang="zh-CN">将款项全额收入我的 Blokbay 账户钱包，并在订单中列出需支付的份额</name>
+            <name lang="ja-JP">支払いを全額 Blokbay アカウントのウォレットで受け取り、支払うべき分配分を注文に記載する</name>
+            <name lang="hi-IN">पूरा भुगतान मेरे Blokbay खाते के वॉलेट में लो और ऑर्डर में चुकाने वाले हिस्से लिखो</name>
+            <name lang="ko-KR">결제 금액 전액을 내 Blokbay 계정 지갑으로 받고 지급할 몫을 주문에 표시</name>
+            <name lang="tr-TR">Ödemenin tamamını Blokbay hesabımın cüzdanına al ve ödenecek payları siparişte listele</name>
+            <name lang="id-ID">Terima pembayaran penuh di wallet akun Blokbay saya dan cantumkan bagian yang harus dibayar di pesanan</name>
+            <name lang="ar-SA">استلام المبلغ كاملًا في محفظة حسابي في Blokbay وعرض الحصص الواجب دفعها في الطلب</name>
+            <name lang="vi-VN">Nhận toàn bộ khoản thanh toán vào ví tài khoản Blokbay của tôi và ghi các phần cần trả vào đơn hàng</name>
+            <name lang="pl-PL">Przyjmij całą płatność na portfel mojego konta Blokbay i wypisz w zamówieniu części do wypłaty</name>
+                </option>
+                <option>
+                    <id>refuse</id>
+                    <name>Do not create the crypto payment for that order: the customer chooses another payment method</name>
+            <name lang="it-IT">Non creare il pagamento crypto per quell'ordine: il cliente sceglie un altro metodo di pagamento</name>
+            <name lang="fr-FR">Ne pas créer le paiement crypto pour cette commande : le client choisit un autre moyen de paiement</name>
+            <name lang="de-DE">Für diese Bestellung keine Krypto-Zahlung erstellen: Der Kunde wählt eine andere Zahlungsart</name>
+            <name lang="es-ES">No crear el pago cripto para ese pedido: el cliente elige otro método de pago</name>
+            <name lang="pt-BR">Não criar o pagamento cripto para esse pedido: o cliente escolhe outro método de pagamento</name>
+            <name lang="ru-RU">Не создавать криптоплатёж для этого заказа: покупатель выбирает другой способ оплаты</name>
+            <name lang="zh-CN">不为该订单创建加密货币付款：由客户选择其他支付方式</name>
+            <name lang="ja-JP">その注文では暗号資産の支払いを作成しない（お客様が別の支払い方法を選択）</name>
+            <name lang="hi-IN">उस ऑर्डर के लिए क्रिप्टो भुगतान न बनाएँ: ग्राहक दूसरी भुगतान विधि चुनता है</name>
+            <name lang="ko-KR">해당 주문에는 암호화폐 결제를 만들지 않음: 고객이 다른 결제 수단을 선택</name>
+            <name lang="tr-TR">O sipariş için kripto ödeme oluşturma: müşteri başka bir ödeme yöntemi seçer</name>
+            <name lang="id-ID">Jangan buat pembayaran kripto untuk pesanan itu: pelanggan memilih metode pembayaran lain</name>
+            <name lang="ar-SA">عدم إنشاء الدفع بالعملات الرقمية لذلك الطلب: يختار العميل طريقة دفع أخرى</name>
+            <name lang="vi-VN">Không tạo thanh toán crypto cho đơn đó: khách hàng chọn phương thức thanh toán khác</name>
+            <name lang="pl-PL">Nie twórz płatności krypto dla tego zamówienia: klient wybiera inną metodę płatności</name>
+                </option>
+            </options>
+            <helpText>For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.</helpText>
+            <helpText lang="it-IT">Per esempio: divisione non ancora attiva sul conto, un ordine sotto 10 USD, una quota sotto 1 USD o più di 7 wallet in un carrello.</helpText>
+            <helpText lang="fr-FR">Par exemple : partage pas encore actif sur le compte, commande inférieure à 10 USD, part inférieure à 1 USD ou plus de 7 wallets dans un panier.</helpText>
+            <helpText lang="de-DE">Zum Beispiel: Aufteilung auf dem Konto noch nicht aktiv, eine Bestellung unter 10 USD, ein Anteil unter 1 USD oder mehr als 7 Wallets in einem Warenkorb.</helpText>
+            <helpText lang="es-ES">Por ejemplo: reparto aún no activo en la cuenta, un pedido de menos de 10 USD, una parte de menos de 1 USD o más de 7 wallets en un carrito.</helpText>
+            <helpText lang="pt-BR">Por exemplo: divisão ainda não ativa na conta, um pedido abaixo de 10 USD, uma parte abaixo de 1 USD ou mais de 7 carteiras em um carrinho.</helpText>
+            <helpText lang="ru-RU">Например: разделение ещё не включено на аккаунте, заказ меньше 10 USD, доля меньше 1 USD или больше 7 кошельков в одной корзине.</helpText>
+            <helpText lang="zh-CN">例如：账户尚未开通分账、订单低于 10 USD、某份额低于 1 USD，或一个购物车中超过 7 个钱包。</helpText>
+            <helpText lang="ja-JP">例：アカウントで分配がまだ有効でない、注文が 10 USD 未満、分配分が 1 USD 未満、1 つのカートに 7 つを超えるウォレット。</helpText>
+            <helpText lang="hi-IN">जैसे: खाते पर बँटवारा अभी चालू नहीं, 10 USD से कम का ऑर्डर, 1 USD से कम का हिस्सा, या एक कार्ट में 7 से ज़्यादा वॉलेट।</helpText>
+            <helpText lang="ko-KR">예: 계정에서 분배가 아직 활성화되지 않음, 10 USD 미만 주문, 1 USD 미만의 몫, 한 장바구니에 7개를 넘는 지갑.</helpText>
+            <helpText lang="tr-TR">Örneğin: paylaşım hesapta henüz etkin değil, 10 USD altında bir sipariş, 1 USD altında bir pay veya bir sepette 7'den fazla cüzdan.</helpText>
+            <helpText lang="id-ID">Misalnya: pembagian belum aktif di akun, pesanan di bawah 10 USD, bagian di bawah 1 USD, atau lebih dari 7 wallet dalam satu keranjang.</helpText>
+            <helpText lang="ar-SA">مثلًا: التقسيم غير مفعّل بعد في الحساب، أو طلب أقل من 10 USD، أو حصة أقل من 1 USD، أو أكثر من 7 محافظ في سلة واحدة.</helpText>
+            <helpText lang="vi-VN">Ví dụ: tính năng chia chưa bật trên tài khoản, đơn hàng dưới 10 USD, một phần dưới 1 USD hoặc hơn 7 ví trong một giỏ hàng.</helpText>
+            <helpText lang="pl-PL">Na przykład: podział jeszcze nieaktywny na koncie, zamówienie poniżej 10 USD, udział poniżej 1 USD lub więcej niż 7 portfeli w jednym koszyku.</helpText>
+        </input-field>
+    </card>
+</config>

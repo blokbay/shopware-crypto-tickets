@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Chia doanh thu vé bằng tiền mã hóa",
+        "intro": "Mỗi vé bán ra được chia ngay lúc thanh toán: mỗi ví nhận phần của mình ngay lập tức, trừ cùng mức phí Blokbay 1%. Ban tổ chức nhận phần còn lại sau các đối tác. Để trống tất cả để nhận toàn bộ giá vào ví chính.",
+        "limits": "Tối đa 7 ví mỗi giao dịch, kể cả ban tổ chức. Hãy dùng ví USDC/USDT trên các mạng EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): cùng một địa chỉ nhận được trên mọi mạng. Tỷ lệ là phần trăm giá vé, tối đa 2 chữ số thập phân; tổng cộng không được vượt quá 100%.",
+        "splitOff": "Tính năng chia tự động chưa được bật trên tài khoản Blokbay của bạn: các đơn hàng được thanh toán toàn bộ vào ví tài khoản Blokbay của bạn và mỗi đơn hàng ghi rõ các phần bạn cần tự trả. Bạn có thể thiết lập tỷ lệ ngay bây giờ; chúng sẽ được dùng ngay khi tính năng chia được bật.",
+        "inherited": "Vé này dùng tỷ lệ chia của sự kiện \"{event}\". Chỉ điền các ô bên dưới nếu muốn vé này có tỷ lệ chia khác.",
+        "eventName": "Sự kiện",
+        "eventHelp": "Tên sự kiện trong bản tóm tắt. Để trống = tên sản phẩm.",
+        "organizer": "Ban tổ chức",
+        "name": "Tên",
+        "wallet": "Ví (EVM, 0x...)",
+        "share": "Tỷ lệ (%)",
+        "mainEmpty": "Để trống = ví chính của cửa hàng",
+        "rest": "{pct}% (phần còn lại)",
+        "partner": "Đối tác {n} (địa điểm, đồng tổ chức, nghệ sĩ...)",
+        "partnerShort": "Đối tác {n}",
+        "save": "Lưu tỷ lệ chia",
+        "saved": "Đã lưu tỷ lệ chia.",
+        "remove": "Xóa tỷ lệ chia",
+        "notSaved": "Chia doanh thu vé bằng tiền mã hóa: tỷ lệ chưa được lưu.",
+        "err": {
+            "wallet_empty": "thiếu ví.",
+            "wallet_checksum": "ví bị gõ sai (checksum không đúng): hãy sao chép lại từ ứng dụng ví.",
+            "wallet_format": "đây không phải địa chỉ ví EVM (0x theo sau là 40 ký tự).",
+            "duplicate": "cùng một ví xuất hiện hai lần.",
+            "share": "tỷ lệ phải là phần trăm lớn hơn 0 và nhỏ hơn 100, tối đa 2 chữ số thập phân.",
+            "sum": "tổng tỷ lệ của các đối tác vượt quá 100%.",
+            "too_many": "tối đa 6 đối tác ngoài ban tổ chức.",
+            "other": "giá trị không hợp lệ."
+        },
+        "menu": "Vé bằng tiền mã hóa",
+        "summary": {
+            "title": "Vé bằng tiền mã hóa: doanh thu và tỷ lệ chia theo sự kiện",
+            "period": "Khoảng thời gian",
+            "d30": "30 ngày qua",
+            "d90": "90 ngày qua",
+            "d365": "12 tháng qua",
+            "all": "Tất cả",
+            "note": "Các đơn đã thanh toán có vé được đặt tỷ lệ chia hoặc tên sự kiện. Phần chia đã trừ phí 1%. \"Đã trả khi thanh toán\" được chuyển thẳng vào ví khi người mua thanh toán; \"Bạn tự trả\" được ví của tài khoản Blokbay của bạn nhận toàn bộ vì đơn không thể chia.",
+            "empty": "Chưa có đơn hàng vé nào được thanh toán trong khoảng thời gian này.",
+            "reasons": "Lý do một số đơn không được chia"
+        },
+        "col": {
+            "event": "Sự kiện",
+            "tickets": "Vé",
+            "orders": "Đơn hàng",
+            "revenue": "Doanh thu",
+            "shares": "Tỷ lệ",
+            "recipient": "Người nhận"
+        },
+        "paidOnPayment": "{amount} đã trả lúc thanh toán",
+        "toPay": "{amount} bạn cần tự trả",
+        "mainWallet": "Ví chính",
+        "limit": "Chỉ tính {n} đơn hàng gần nhất: hãy chọn khoảng thời gian ngắn hơn.",
+        "reason": {
+            "split_unavailable": "tính năng chia tự động chưa được bật trên tài khoản Blokbay của bạn",
+            "main_wallet": "chưa đặt ví chính trong cài đặt thanh toán",
+            "too_many": "hơn 7 ví trong một đơn hàng",
+            "amount": "đơn hàng dưới 10 USD (hoặc tương đương)",
+            "min": "có phần dưới 1 USD (hoặc tương đương)",
+            "one_wallet": "toàn bộ đơn hàng vào một ví duy nhất không phải ví chính",
+            "blocked": "một ví bị tổ chức phát hành đồng tiền chặn",
+            "other": "Blokbay đã từ chối việc chia"
+        }
+    }
+}

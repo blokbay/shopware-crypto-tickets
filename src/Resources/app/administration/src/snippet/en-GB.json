@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Crypto ticket split",
+        "intro": "Each ticket sold is split at the moment of payment: every wallet receives its share straight away, minus the same 1% Blokbay fee. The organizer receives what the partners leave. Leave everything empty to receive the whole price in the main wallet.",
+        "limits": "Up to 7 wallets per payment, the organizer included. Use USDC/USDT wallets on EVM networks (Ethereum, Polygon, BNB Chain, Base, Arbitrum): the same address receives on every network. Shares are percentages of the ticket price with at most 2 decimals; together they cannot exceed 100%.",
+        "splitOff": "Automatic split is not active on your Blokbay account yet: orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can set the shares now; they are used as soon as the split is active.",
+        "inherited": "This ticket uses the shares of the event \"{event}\". Fill in the fields below only to give this ticket different shares.",
+        "eventName": "Event",
+        "eventHelp": "Name of the event in the summary. Empty = product name.",
+        "organizer": "Organizer",
+        "name": "Name",
+        "wallet": "Wallet (EVM, 0x...)",
+        "share": "Share (%)",
+        "mainEmpty": "Empty = main wallet of the store",
+        "rest": "{pct}% (the rest)",
+        "partner": "Partner {n} (venue, co-organizer, artist...)",
+        "partnerShort": "Partner {n}",
+        "save": "Save shares",
+        "saved": "Shares saved.",
+        "remove": "Remove shares",
+        "notSaved": "Crypto ticket split: the shares were not saved.",
+        "err": {
+            "wallet_empty": "the wallet is missing.",
+            "wallet_checksum": "the wallet has a typing error (wrong checksum): copy it again from the wallet app.",
+            "wallet_format": "this is not an EVM wallet address (0x followed by 40 characters).",
+            "duplicate": "the same wallet appears twice.",
+            "share": "the share must be a percentage above 0 and below 100, with at most 2 decimals.",
+            "sum": "the shares of the partners add up to more than 100%.",
+            "too_many": "at most 6 partners besides the organizer.",
+            "other": "value not valid."
+        },
+        "menu": "Crypto tickets",
+        "summary": {
+            "title": "Crypto tickets: revenue and shares per event",
+            "period": "Period",
+            "d30": "Last 30 days",
+            "d90": "Last 90 days",
+            "d365": "Last 12 months",
+            "all": "All",
+            "note": "Paid orders with tickets that have shares or an event name. Shares are net of the 1% fee. \"Paid on payment\" went straight to the wallet when the buyer paid; \"To pay yourself\" was received in full by the wallet of your Blokbay account because the order could not be split.",
+            "empty": "No paid ticket orders in this period yet.",
+            "reasons": "Why some orders were not split"
+        },
+        "col": {
+            "event": "Event",
+            "tickets": "Tickets",
+            "orders": "Orders",
+            "revenue": "Revenue",
+            "shares": "Shares",
+            "recipient": "Recipient"
+        },
+        "paidOnPayment": "{amount} paid on payment",
+        "toPay": "{amount} to pay yourself",
+        "mainWallet": "Main wallet",
+        "limit": "Only the latest {n} orders are counted: choose a shorter period.",
+        "reason": {
+            "split_unavailable": "automatic split is not active on your Blokbay account yet",
+            "main_wallet": "the main wallet is not set in the payment settings",
+            "too_many": "more than 7 wallets in one order",
+            "amount": "the order is below 10 USD (or the equivalent)",
+            "min": "a share is below 1 USD (or the equivalent)",
+            "one_wallet": "the whole order goes to one wallet that is not the main wallet",
+            "blocked": "a wallet is blocked by the issuer of the coin",
+            "other": "the split was refused by Blokbay"
+        }
+    }
+}

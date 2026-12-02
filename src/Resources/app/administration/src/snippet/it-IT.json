@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Divisione dei biglietti in crypto",
+        "intro": "Ogni biglietto venduto viene diviso al momento del pagamento: ogni wallet riceve subito la sua quota, meno la stessa commissione Blokbay dell'1%. L'organizzatore riceve ciò che lasciano i soci. Lascia tutto vuoto per ricevere l'intero prezzo sul wallet principale.",
+        "limits": "Fino a 7 wallet per pagamento, organizzatore compreso. Usa wallet USDC/USDT sulle reti EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): lo stesso indirizzo riceve su tutte le reti. Le quote sono percentuali del prezzo del biglietto con al massimo 2 decimali; insieme non possono superare il 100%.",
+        "splitOff": "La divisione automatica non è ancora attiva sul tuo conto Blokbay: gli ordini vengono pagati per intero sul wallet del tuo conto Blokbay e ogni ordine elenca le parti che devi pagare tu. Puoi impostare le quote già ora; verranno usate appena la divisione sarà attiva.",
+        "inherited": "Questo biglietto usa le quote dell'evento \"{event}\". Compila i campi qui sotto solo per dare a questo biglietto quote diverse.",
+        "eventName": "Evento",
+        "eventHelp": "Nome dell'evento nel riepilogo. Vuoto = nome del prodotto.",
+        "organizer": "Organizzatore",
+        "name": "Nome",
+        "wallet": "Wallet (EVM, 0x...)",
+        "share": "Quota (%)",
+        "mainEmpty": "Vuoto = wallet principale del negozio",
+        "rest": "{pct}% (il resto)",
+        "partner": "Socio {n} (locale, co-organizzatore, artista...)",
+        "partnerShort": "Socio {n}",
+        "save": "Salva le quote",
+        "saved": "Quote salvate.",
+        "remove": "Rimuovi le quote",
+        "notSaved": "Divisione dei biglietti in crypto: le quote non sono state salvate.",
+        "err": {
+            "wallet_empty": "manca il wallet.",
+            "wallet_checksum": "il wallet ha un errore di battitura (somma di controllo sbagliata): copialo di nuovo dall'app del wallet.",
+            "wallet_format": "questo non è un indirizzo di wallet EVM (0x seguito da 40 caratteri).",
+            "duplicate": "lo stesso wallet compare due volte.",
+            "share": "la quota deve essere una percentuale sopra 0 e sotto 100, con al massimo 2 decimali.",
+            "sum": "le quote dei soci superano il 100%.",
+            "too_many": "al massimo 6 soci oltre all'organizzatore.",
+            "other": "valore non valido."
+        },
+        "menu": "Biglietti in crypto",
+        "summary": {
+            "title": "Biglietti in crypto: incassi e quote per evento",
+            "period": "Periodo",
+            "d30": "Ultimi 30 giorni",
+            "d90": "Ultimi 90 giorni",
+            "d365": "Ultimi 12 mesi",
+            "all": "Tutto",
+            "note": "Ordini pagati con biglietti che hanno quote o un nome dell'evento. Le quote sono al netto dell'1%. \"Pagato al pagamento\" è andato direttamente al wallet quando il cliente ha pagato; \"Da pagare tu\" è arrivato per intero al wallet del tuo account Blokbay perché l'ordine non era divisibile.",
+            "empty": "Ancora nessun ordine di biglietti pagato in questo periodo.",
+            "reasons": "Perché alcuni ordini non sono stati divisi"
+        },
+        "col": {
+            "event": "Evento",
+            "tickets": "Biglietti",
+            "orders": "Ordini",
+            "revenue": "Incasso",
+            "shares": "Quote",
+            "recipient": "Destinatario"
+        },
+        "paidOnPayment": "{amount} pagato al pagamento",
+        "toPay": "{amount} da pagare tu",
+        "mainWallet": "Wallet principale",
+        "limit": "Sono contati solo gli ultimi {n} ordini: scegli un periodo più breve.",
+        "reason": {
+            "split_unavailable": "la divisione automatica non è ancora attiva sul tuo conto Blokbay",
+            "main_wallet": "il wallet principale non è impostato nelle impostazioni di pagamento",
+            "too_many": "più di 7 wallet in un ordine",
+            "amount": "l'ordine è sotto 10 USD (o l'equivalente)",
+            "min": "una quota è sotto 1 USD (o l'equivalente)",
+            "one_wallet": "l'intero ordine va a un solo wallet che non è il wallet principale",
+            "blocked": "un wallet è bloccato dall'emittente della moneta",
+            "other": "la divisione è stata rifiutata da Blokbay"
+        }
+    }
+}

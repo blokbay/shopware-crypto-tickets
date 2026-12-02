@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Krypto-Ticketaufteilung",
+        "intro": "Jedes verkaufte Ticket wird beim Bezahlen aufgeteilt: Jede Wallet erhält sofort ihren Anteil, abzüglich derselben Blokbay-Gebühr von 1 %. Der Veranstalter erhält, was die Partner übrig lassen. Lass alles leer, um den ganzen Preis auf der Haupt-Wallet zu erhalten.",
+        "limits": "Bis zu 7 Wallets pro Zahlung, Veranstalter eingeschlossen. Verwende USDC/USDT-Wallets in EVM-Netzwerken (Ethereum, Polygon, BNB Chain, Base, Arbitrum): Dieselbe Adresse empfängt in jedem Netzwerk. Anteile sind Prozent des Ticketpreises mit höchstens 2 Nachkommastellen; zusammen dürfen sie 100 % nicht überschreiten.",
+        "splitOff": "Die automatische Aufteilung ist auf deinem Blokbay-Konto noch nicht aktiv: Bestellungen werden vollständig an die Wallet deines Blokbay-Kontos bezahlt, und jede Bestellung listet die Anteile auf, die du selbst auszahlen musst. Du kannst die Anteile schon jetzt festlegen; sie werden verwendet, sobald die Aufteilung aktiv ist.",
+        "inherited": "Dieses Ticket verwendet die Anteile der Veranstaltung „{event}“. Fülle die Felder unten nur aus, um diesem Ticket andere Anteile zu geben.",
+        "eventName": "Veranstaltung",
+        "eventHelp": "Name der Veranstaltung in der Übersicht. Leer = Produktname.",
+        "organizer": "Veranstalter",
+        "name": "Name",
+        "wallet": "Wallet (EVM, 0x...)",
+        "share": "Anteil (%)",
+        "mainEmpty": "Leer = Haupt-Wallet des Shops",
+        "rest": "{pct}% (der Rest)",
+        "partner": "Partner {n} (Location, Mitveranstalter, Künstler...)",
+        "partnerShort": "Partner {n}",
+        "save": "Anteile speichern",
+        "saved": "Anteile gespeichert.",
+        "remove": "Anteile entfernen",
+        "notSaved": "Krypto-Ticketaufteilung: Die Anteile wurden nicht gespeichert.",
+        "err": {
+            "wallet_empty": "die Wallet fehlt.",
+            "wallet_checksum": "die Wallet enthält einen Tippfehler (falsche Prüfsumme): kopiere sie erneut aus der Wallet-App.",
+            "wallet_format": "das ist keine EVM-Wallet-Adresse (0x gefolgt von 40 Zeichen).",
+            "duplicate": "dieselbe Wallet kommt zweimal vor.",
+            "share": "der Anteil muss ein Prozentsatz über 0 und unter 100 mit höchstens 2 Nachkommastellen sein.",
+            "sum": "die Anteile der Partner ergeben zusammen mehr als 100 %.",
+            "too_many": "höchstens 6 Partner neben dem Veranstalter.",
+            "other": "ungültiger Wert."
+        },
+        "menu": "Krypto-Tickets",
+        "summary": {
+            "title": "Krypto-Tickets: Einnahmen und Anteile pro Veranstaltung",
+            "period": "Zeitraum",
+            "d30": "Letzte 30 Tage",
+            "d90": "Letzte 90 Tage",
+            "d365": "Letzte 12 Monate",
+            "all": "Alle",
+            "note": "Bezahlte Bestellungen mit Tickets, die Anteile oder einen Veranstaltungsnamen haben. Anteile verstehen sich abzüglich der 1 % Gebühr. „Bei Zahlung bezahlt“ ging bei der Zahlung direkt an das Wallet; „Selbst zu zahlen“ ging vollständig an das Wallet Ihres Blokbay-Kontos, weil die Bestellung nicht aufgeteilt werden konnte.",
+            "empty": "In diesem Zeitraum noch keine bezahlten Ticketbestellungen.",
+            "reasons": "Warum einige Bestellungen nicht aufgeteilt wurden"
+        },
+        "col": {
+            "event": "Veranstaltung",
+            "tickets": "Tickets",
+            "orders": "Bestellungen",
+            "revenue": "Einnahmen",
+            "shares": "Anteile",
+            "recipient": "Empfänger"
+        },
+        "paidOnPayment": "{amount} beim Bezahlen ausgezahlt",
+        "toPay": "{amount} selbst auszuzahlen",
+        "mainWallet": "Haupt-Wallet",
+        "limit": "Nur die letzten {n} Bestellungen werden gezählt: wähle einen kürzeren Zeitraum.",
+        "reason": {
+            "split_unavailable": "die automatische Aufteilung ist auf deinem Blokbay-Konto noch nicht aktiv",
+            "main_wallet": "die Haupt-Wallet ist in den Zahlungseinstellungen nicht festgelegt",
+            "too_many": "mehr als 7 Wallets in einer Bestellung",
+            "amount": "die Bestellung liegt unter 10 USD (oder dem Gegenwert)",
+            "min": "ein Anteil liegt unter 1 USD (oder dem Gegenwert)",
+            "one_wallet": "die ganze Bestellung geht an eine einzige Wallet, die nicht die Haupt-Wallet ist",
+            "blocked": "eine Wallet ist vom Herausgeber des Coins gesperrt",
+            "other": "die Aufteilung wurde von Blokbay abgelehnt"
+        }
+    }
+}

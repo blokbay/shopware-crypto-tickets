@@ -1,0 +1,67 @@
+{
+    "blokbay-tickets": {
+        "tab": "Podział przychodu z biletów w krypto",
+        "intro": "Każdy sprzedany bilet jest dzielony w chwili płatności: każdy portfel od razu otrzymuje swój udział, pomniejszony o tę samą opłatę Blokbay w wysokości 1%. Organizator otrzymuje to, co zostaje po partnerach. Zostaw wszystko puste, aby otrzymywać całą cenę na portfel główny.",
+        "limits": "Do 7 portfeli na płatność, wliczając organizatora. Używaj portfeli USDC/USDT w sieciach EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): ten sam adres odbiera we wszystkich sieciach. Udziały to procent ceny biletu z maksymalnie 2 miejscami po przecinku; razem nie mogą przekroczyć 100%.",
+        "splitOff": "Automatyczny podział nie jest jeszcze aktywny na Twoim koncie Blokbay: zamówienia są opłacane w całości na portfel Twojego konta Blokbay, a każde zamówienie wymienia części, które musisz wypłacić samodzielnie. Udziały możesz ustawić już teraz; zostaną użyte, gdy tylko podział będzie aktywny.",
+        "inherited": "Ten bilet używa udziałów wydarzenia „{event}”. Wypełnij pola poniżej tylko wtedy, gdy chcesz nadać temu biletowi inne udziały.",
+        "eventName": "Wydarzenie",
+        "eventHelp": "Nazwa wydarzenia w podsumowaniu. Puste = nazwa produktu.",
+        "organizer": "Organizator",
+        "name": "Nazwa",
+        "wallet": "Portfel (EVM, 0x...)",
+        "share": "Udział (%)",
+        "mainEmpty": "Puste = portfel główny sklepu",
+        "rest": "{pct}% (reszta)",
+        "partner": "Partner {n} (miejsce wydarzenia, współorganizator, artysta...)",
+        "partnerShort": "Partner {n}",
+        "save": "Zapisz udziały",
+        "saved": "Udziały zapisane.",
+        "remove": "Usuń udziały",
+        "notSaved": "Podział przychodu z biletów w krypto: udziały nie zostały zapisane.",
+        "err": {
+            "wallet_empty": "brak portfela.",
+            "wallet_checksum": "w portfelu jest literówka (zła suma kontrolna): skopiuj go ponownie z aplikacji portfela.",
+            "wallet_format": "to nie jest adres portfela EVM (0x i 40 znaków).",
+            "duplicate": "ten sam portfel występuje dwa razy.",
+            "share": "udział musi być procentem większym od 0 i mniejszym od 100, z maksymalnie 2 miejscami po przecinku.",
+            "sum": "udziały partnerów razem przekraczają 100%.",
+            "too_many": "najwyżej 6 partnerów oprócz organizatora.",
+            "other": "nieprawidłowa wartość."
+        },
+        "menu": "Bilety za krypto",
+        "summary": {
+            "title": "Bilety za krypto: przychód i udziały według wydarzeń",
+            "period": "Okres",
+            "d30": "Ostatnie 30 dni",
+            "d90": "Ostatnie 90 dni",
+            "d365": "Ostatnie 12 miesięcy",
+            "all": "Wszystko",
+            "note": "Opłacone zamówienia z biletami, które mają udziały lub nazwę wydarzenia. Udziały są pomniejszone o opłatę 1%. „Wypłacone przy płatności” trafiło od razu do portfela, gdy kupujący zapłacił; „Do wypłacenia samodzielnie” w całości otrzymał portfel Twojego konta Blokbay, bo zamówienia nie dało się podzielić.",
+            "empty": "Brak opłaconych zamówień biletów w tym okresie.",
+            "reasons": "Dlaczego niektóre zamówienia nie zostały podzielone"
+        },
+        "col": {
+            "event": "Wydarzenie",
+            "tickets": "Bilety",
+            "orders": "Zamówienia",
+            "revenue": "Przychód",
+            "shares": "Udziały",
+            "recipient": "Odbiorca"
+        },
+        "paidOnPayment": "{amount} wypłacone przy płatności",
+        "toPay": "{amount} do wypłaty przez Ciebie",
+        "mainWallet": "Portfel główny",
+        "limit": "Liczone są tylko ostatnie {n} zamówienia: wybierz krótszy okres.",
+        "reason": {
+            "split_unavailable": "automatyczny podział nie jest jeszcze aktywny na Twoim koncie Blokbay",
+            "main_wallet": "portfel główny nie jest ustawiony w ustawieniach płatności",
+            "too_many": "więcej niż 7 portfeli w jednym zamówieniu",
+            "amount": "zamówienie jest poniżej 10 USD (lub równowartości)",
+            "min": "udział jest poniżej 1 USD (lub równowartości)",
+            "one_wallet": "całe zamówienie trafia na jeden portfel, który nie jest portfelem głównym",
+            "blocked": "portfel jest zablokowany przez emitenta monety",
+            "other": "Blokbay odrzucił podział"
+        }
+    }
+}
