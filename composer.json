@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-tickets",
-    "description": "Sell event tickets in crypto and split each sale between organizer, venue and up to 6 partners: every wallet is paid in the same transaction. 1% per payment, no custody.",
+    "description": "Crypto event tickets for Shopware 6 by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
     "version": "1.0.0",
     "type": "shopware-platform-plugin",
     "keywords": [
@@ -14,7 +14,8 @@
         "usdt",
         "usdc",
         "non-custodial",
-        "blokbay"
+        "blokbay",
+        "decentralized crypto payment gateway"
     ],
     "license": "MIT",
     "authors": [
