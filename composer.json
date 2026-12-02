@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-tickets",
-    "description": "Crypto event tickets for Shopware 6 by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
+    "description": "Decentralized Crypto Payment Gateway. Crypto event tickets for Shopware 6 by Blokbay, a decentralized crypto payment gateway: sell tickets in USDT and USDC and split each sale between organizer, venue and partners.",
     "version": "1.1.0",
     "type": "shopware-platform-plugin",
     "keywords": [

@@ -1,4 +1,4 @@
-# Blokbay Crypto Tickets & Revenue Split for Shopware 6
+# Blokbay Crypto Tickets – Decentralized USDT & USDC Payments for Shopware 6
 
 > **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
 
