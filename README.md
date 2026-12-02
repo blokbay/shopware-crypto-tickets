@@ -1,5 +1,7 @@
 # Blokbay Crypto Tickets & Revenue Split for Shopware 6
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 Sell event tickets in crypto and split each sale between the organizer, the venue and up to 6 partners (venue, co-organizer, artist,
