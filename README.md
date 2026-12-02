@@ -32,3 +32,13 @@ Tickets mit Krypto verkaufen und jede Zahlung zwischen Veranstalter, Location un
 derselben Transaktion. Blokbay verwahrt nie Gelder, 1 % pro Zahlung. Anteile im Produkt-Tab „Crypto ticket split“ (EIP-55-Prüfung,
 Summe höchstens 100 %), Übersicht pro Veranstaltung unter Bestellungen > Crypto tickets. Nicht aufteilbare Bestellungen werden vollständig
 an das Wallet des Blokbay-Kontos gezahlt, die selbst zu zahlenden Anteile werden festgehalten. Benötigt „Blokbay Krypto-Zahlungen“.
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+Test mode does not cover orders split between several wallets: those are always real payments. To try the split itself, make a small real order.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
